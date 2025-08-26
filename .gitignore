@@ -1,0 +1,7 @@
+backups/
+logs/
+*.zip
+.env
+*.key
+*.pem
+aws_credentials.txt
